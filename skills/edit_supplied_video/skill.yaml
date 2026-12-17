@@ -1,0 +1,8 @@
+name: "edit_supplied_video"
+title: "Edit a Supplied Video"
+description: "Edit a clip or screen recording the user supplied into a clean promo, keeping the source footage and voice they chose and hiding private material. Use when the user uploads a video and asks for an edit, a promo on the same clip, or private items hidden."
+category: "Media"
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active
