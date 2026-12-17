@@ -48,3 +48,15 @@
 
 ## مهارة أصلية مضافة
 - `design-quality`: معايير جودة التصميم البصري، أصلية.
+
+## تحديث: مصادر المهارات المضافة حتى العدد 56
+
+- anthropics/skills (Apache-2.0) — https://github.com/anthropics/skills — أضيفت: doc-coauthoring، internal-comms، brand-guidelines، theme-factory، pdf، docx، xlsx، pptx.
+- jiji262/claude-design-skill (MIT) — https://github.com/jiji262/claude-design-skill — claude-design.
+- howardz27/poster-generator-skill (MIT) — https://github.com/howardz27/poster-generator-skill — poster-generator.
+- jiemianduan/poster-style-transfer (MIT) — https://github.com/jiemianduan/poster-style-transfer — poster-style-transfer.
+- blacktwist/social-media-skills (MIT) — https://github.com/blacktwist/social-media-skills — post-writer-sms، hook-writer-sms، thread-writer-sms.
+- K-Dense-AI/scientific-agent-skills (MIT) — https://github.com/K-Dense-AI/scientific-agent-skills — matplotlib وحدها.
+- Weizhena/Deep-Research-skills (MIT) — https://github.com/Weizhena/Deep-Research-skills — research-deep، research-report.
+- مهارات أصلية في الحزمة: text-formatting، design-quality، hook-and-wow، data-analysis، presentation-storytelling، image-generation-direction، audio-podcast-production، project-management-followup، concise-answers، humanize-text، interview-before-execution.
+- الخطوط الإنجليزية من Google Fonts (حرة الترخيص): Playfair Display, DM Serif Display, Instrument Serif, Bebas Neue, Anton, Archivo Black, Oswald, Space Grotesk, Sora, Montserrat, Manrope, Archivo.
