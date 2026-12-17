@@ -38,3 +38,13 @@
 
 - الخطوط العربية المذكورة من Google Fonts (مستودع google/fonts)، كلها حرة الترخيص (SIL Open Font License غالبًا): Aref Ruqaa, Amiri, El Messiri, Marhey, Lemonada, Changa, Cairo, Almarai, Reem Kufi, IBM Plex Sans Arabic, Tajawal.
 - نبرة (nabrah.ai.studio) خدمة خارجية اختيارية للصوت العربي، تُربط عبر MCP على https://nabrah.ai.studio/api/mcp، وليست جزءًا من هذه الحزمة ولا تعيد الحزمة نشر أي من محتواها.
+
+## Owl-Listener/designer-skills — MIT
+الرابط: https://github.com/Owl-Listener/designer-skills
+المهارات المختارة: visual-hierarchy، typography-scale، critique-visual-hierarchy
+
+## تحديث anthropics/skills
+أضيفت canvas-design إلى المختارات (Apache-2.0).
+
+## مهارة أصلية مضافة
+- `design-quality`: معايير جودة التصميم البصري، أصلية.
