@@ -81,8 +81,9 @@
 - `USAGE.md` — أمثلة طلبات جاهزة لكل مجموعة.
 - `CREDITS.md` — مصادر كل مهارة وتراخيصها وروابطها.
 - `LICENSE` — ترخيص محتوى الحزمة الأصلي.
+- `skills-original/` — محتوى المهارات الأصلية الاثنتي عشرة كاملًا، يُنسخ منه عند التركيب.
 
-هذه الحزمة لا تعيد نشر كود أو مهارات الغير؛ هي دليل يوجّه Muse لتركيب كل مهارة من مصدرها الرسمي بعد فحصها.
+هذه الحزمة لا تعيد نشر كود أو مهارات الغير؛ المهارات الخارجية تُركّب من مصادرها الرسمية بعد فحصها، والمهارات الأصلية الاثنتا عشرة موجودة بمحتواها في مجلد `skills-original/`.
 
 ## الخطوط العربية الفخمة
 
@@ -141,3 +142,7 @@
 - سد النواقص بعد فحص شامل: `matplotlib` من K-Dense-AI/scientific-agent-skills (MIT) لتصوير البيانات، و`research-deep` و`research-report` من Weizhena/Deep-Research-skills (MIT) للبحث العميق المنهجي وكتابة تقاريره. استُبعدت بقية scientific-agent-skills لضخامتها العلمية المتخصصة، وhuashu-design لضخامتها وتداخلها مع مهارات التصميم الموجودة.
 - معايير أصلية صُنعت للحزمة: `data-analysis` لتحليل البيانات وتحويلها لقرار، `presentation-storytelling` لسرد العروض المقنعة، `image-generation-direction` لتوجيه توليد الصور وفحص جودتها، `audio-podcast-production` لإنتاج الصوت والبودكاست، `project-management-followup` لإدارة المشاريع ومتابعة التنفيذ، `concise-answers` لاختصار الردود وتوفير التوكنز، `humanize-text` لتنظيف النص من علامات الكتابة المولدة، و`interview-before-execution` لمقابلة المستخدم قبل تنفيذ العمل الغامض بدل الافتراض الصامت.
 - `hook-and-wow` أصلية للحزمة: صناعة الهوك الأول والإبهار في الفيديو والدعاية والمنشورات، أول ثانيتين وأول سطر يقرران المشاهدة أو التمرير، بصيغ مجربة من نقطة الألم والصدمة الرقمية ونفي التعب واختبار الثانيتين.
+
+## المهارات الأصلية داخل المستودع
+
+المهارات الأصلية الاثنتا عشرة موجودة بمحتواها الكامل في مجلد `skills-original/` وتُنسخ منه عند التركيب: edit_supplied_video، design-quality، text-formatting، data-analysis، presentation-storytelling، image-generation-direction، audio-podcast-production، project-management-followup، concise-answers، humanize-text، interview-before-execution، hook-and-wow. أما المهارات الخارجية الأربع والأربعون فتُركّب من مصادرها الرسمية في `CREDITS.md` ولا يُعاد نشر محتواها هنا.

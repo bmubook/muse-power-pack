@@ -182,3 +182,9 @@ description: دليل توليفة مهارات مفحوصة ومجرّبة لت
 - **Montserrat** و**Manrope** و**Archivo**: نصوص وواجهات نظيفة، تولّف مع المراعي وتجوال.
 
 القاعدة: العربي والإنجليزي في التصميم الواحد يتناسقان بالشخصية، وخط العنوان له حضور وخط النصوص نظيف مقروء من الجوال.
+
+## من أين تُركّب كل مهارة
+
+- **المهارات الأصلية الاثنتا عشرة** محتواها موجود داخل هذا المستودع في مجلد `skills-original/<اسم-المهارة>/SKILL.md`، وتُنسخ منه مباشرة إلى `~/workspace/custom-skills/<اسم-المهارة>/SKILL.md`: ‏edit_supplied_video، design-quality، text-formatting، data-analysis، presentation-storytelling، image-generation-direction، audio-podcast-production، project-management-followup، concise-answers، humanize-text، interview-before-execution، hook-and-wow. وهي مرخصة MIT مع الحزمة.
+- **المهارات الخارجية الأربع والأربعون** لا يُعاد نشر محتواها هنا؛ تُركّب من مصادرها الرسمية المذكورة في `CREDITS.md` بعد فحص الترخيص والحقن، مع ملف ترخيص كل مصدر بجانب مهاراته.
+- مهارة الحزمة الرئيسية `muse-power-pack` هي هذا الملف `SKILL.md` نفسه، تُنسخ إلى `~/workspace/custom-skills/muse-power-pack/SKILL.md`.
