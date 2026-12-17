@@ -81,9 +81,9 @@
 - `USAGE.md` — أمثلة طلبات جاهزة لكل مجموعة.
 - `CREDITS.md` — مصادر كل مهارة وتراخيصها وروابطها.
 - `LICENSE` — ترخيص محتوى الحزمة الأصلي.
-- `skills-original/` — محتوى المهارات الأصلية الاثنتي عشرة كاملًا، يُنسخ منه عند التركيب.
+- `skills/` — المهارات الـ56 كلها بمجلداتها وملفاتها وتراخيصها، تُنسخ منه مباشرة عند التركيب.
 
-هذه الحزمة لا تعيد نشر كود أو مهارات الغير؛ المهارات الخارجية تُركّب من مصادرها الرسمية بعد فحصها، والمهارات الأصلية الاثنتا عشرة موجودة بمحتواها في مجلد `skills-original/`.
+المهارات الـ56 كلها موجودة داخل هذا المستودع في مجلد `skills/`، فالتثبيت نسخ مباشر بدون جلب من الخارج. المهارات الخارجية أعيد نشرها بتراخيصها الحرة مع ملفات تراخيصها، ومصادرها موثقة في `CREDITS.md`.
 
 ## الخطوط العربية الفخمة
 
@@ -143,6 +143,7 @@
 - معايير أصلية صُنعت للحزمة: `data-analysis` لتحليل البيانات وتحويلها لقرار، `presentation-storytelling` لسرد العروض المقنعة، `image-generation-direction` لتوجيه توليد الصور وفحص جودتها، `audio-podcast-production` لإنتاج الصوت والبودكاست، `project-management-followup` لإدارة المشاريع ومتابعة التنفيذ، `concise-answers` لاختصار الردود وتوفير التوكنز، `humanize-text` لتنظيف النص من علامات الكتابة المولدة، و`interview-before-execution` لمقابلة المستخدم قبل تنفيذ العمل الغامض بدل الافتراض الصامت.
 - `hook-and-wow` أصلية للحزمة: صناعة الهوك الأول والإبهار في الفيديو والدعاية والمنشورات، أول ثانيتين وأول سطر يقرران المشاهدة أو التمرير، بصيغ مجربة من نقطة الألم والصدمة الرقمية ونفي التعب واختبار الثانيتين.
 
-## المهارات الأصلية داخل المستودع
+## المهارات كلها داخل المستودع
 
-المهارات الأصلية الاثنتا عشرة موجودة بمحتواها الكامل في مجلد `skills-original/` وتُنسخ منه عند التركيب: edit_supplied_video، design-quality، text-formatting، data-analysis، presentation-storytelling، image-generation-direction، audio-podcast-production، project-management-followup، concise-answers، humanize-text، interview-before-execution، hook-and-wow. أما المهارات الخارجية الأربع والأربعون فتُركّب من مصادرها الرسمية في `CREDITS.md` ولا يُعاد نشر محتواها هنا.
+المهارات الـ56 كلها موجودة بمجلداتها الكاملة في `skills/` وتُنسخ منه مباشرة عند التركيب، ومنها الأصلية الاثنتا عشرة: edit_supplied_video، design-quality، text-formatting، data-analysis، presentation-storytelling، image-generation-direction، audio-podcast-production، project-management-followup، concise-answers، humanize-text، interview-before-execution، hook-and-wow. والخارجية الأربع والأربعون معها بتراخيصها، ومصادرها موثقة في `CREDITS.md`.
+- النسخ داخل المستودع مقصود للأمان: كل مهارة مثبتة هنا هي النسخة التي فُحصت واعتُمدت، فلا يفاجئك تعديل أو اختراق لاحق في مستودع صاحبها يغير ما يثبته وكيلك. التحديث يمر عندنا بفحص جديد قبل اعتماده.

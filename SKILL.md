@@ -185,6 +185,5 @@ description: دليل توليفة مهارات مفحوصة ومجرّبة لت
 
 ## من أين تُركّب كل مهارة
 
-- **المهارات الأصلية الاثنتا عشرة** محتواها موجود داخل هذا المستودع في مجلد `skills-original/<اسم-المهارة>/SKILL.md`، وتُنسخ منه مباشرة إلى `~/workspace/custom-skills/<اسم-المهارة>/SKILL.md`: ‏edit_supplied_video، design-quality، text-formatting، data-analysis، presentation-storytelling، image-generation-direction، audio-podcast-production، project-management-followup، concise-answers، humanize-text، interview-before-execution، hook-and-wow. وهي مرخصة MIT مع الحزمة.
-- **المهارات الخارجية الأربع والأربعون** لا يُعاد نشر محتواها هنا؛ تُركّب من مصادرها الرسمية المذكورة في `CREDITS.md` بعد فحص الترخيص والحقن، مع ملف ترخيص كل مصدر بجانب مهاراته.
+- **المهارات الـ56 كلها** موجودة داخل هذا المستودع في مجلد `skills/<اسم-المهارة>/` بملفاتها وتراخيصها، والتثبيت نسخ مباشر منها إلى `~/workspace/custom-skills/<اسم-المهارة>/` بعد فحص سريع وعرض القائمة وموافقة المستخدم. منها الأصلية الاثنتا عشرة المرخصة MIT مع الحزمة، والخارجية الأربع والأربعون بتراخيصها الحرة ومصادرها موثقة في `CREDITS.md`.
 - مهارة الحزمة الرئيسية `muse-power-pack` هي هذا الملف `SKILL.md` نفسه، تُنسخ إلى `~/workspace/custom-skills/muse-power-pack/SKILL.md`.
