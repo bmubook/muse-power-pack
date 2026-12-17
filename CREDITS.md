@@ -33,3 +33,8 @@
 
 ## مستبعدات ذُكرت للتوثيق لا للاستخدام
 ذُكرت في README أسماء مستودعات استُبعدت لانعدام الترخيص أو الدفع لخدمة خارجية، توثيقًا لقرار الاستبعاد فقط، ولا يُستخدم منها أي محتوى.
+
+## الخطوط والصوت
+
+- الخطوط العربية المذكورة من Google Fonts (مستودع google/fonts)، كلها حرة الترخيص (SIL Open Font License غالبًا): Aref Ruqaa, Amiri, El Messiri, Marhey, Lemonada, Changa, Cairo, Almarai, Reem Kufi, IBM Plex Sans Arabic, Tajawal.
+- نبرة (nabrah.ai.studio) خدمة خارجية اختيارية للصوت العربي، تُربط عبر MCP على https://nabrah.ai.studio/api/mcp، وليست جزءًا من هذه الحزمة ولا تعيد الحزمة نشر أي من محتواها.
